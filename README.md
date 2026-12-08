@@ -1,3 +1,8 @@
+| Now Playing | Library | Audio Quality |
+| :---: | :---: | :---: |
+| <img src="<img width="1224" height="2700" alt="Screenshot_20261208_215625" src="https://github.com/user-attachments/assets/318016f9-88b0-4732-8b0c-d51de696c96d" />" width="240" /> | <img src="<img width="1224" height="2700" alt="Screenshot_20261208_215457" src="https://github.com/user-attachments/assets/261dcd9c-a019-438a-a875-a52e3092fa66" />" width="240" /> | <img src="<img width="1224" height="2700" alt="Screenshot_20261208_215643" src="https://github.com/user-attachments/assets/e42be772-6925-4ed6-ba1d-1f5ac15d22f4" />" width="240" /> |
+
+
 # Audixion X (Beta)
 
 **Audixion X** is a native offline audiophile music player for Android built for high-resolution local playback, bit-perfect USB DAC routing, and precision digital signal processing.
