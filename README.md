@@ -37,7 +37,7 @@ Hardware compatibility varies widely across Android OEMs and external DACs. Feed
 
 ## 🐛 How to Report a Bug
 
-You can report bugs in our **Telegram Beta Group** or open an **Issue** right here on GitHub using the format below:
+You can report bugs in our [Telegram Beta Group](https://t.me/AudixionX) or open an **Issue** right here on GitHub using the format below:
 
 ```text
 - Device Model: (e.g., Pixel 8, Samsung S23, POCO F5)
